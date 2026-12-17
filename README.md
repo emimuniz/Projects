@@ -10,13 +10,13 @@
 
 ## 🏷️ Projetos em React Js
 - [💡 AppCorona](https://github.com/emimuniz/APPCORONA/tree/master/app-corona)
-- [💡 Pepitto](https://github.com/emimuniz/Pepitto/tree/master/pepitto)
+- [💡 Pepitto](https://github.com/emimuniz/Pepitto/tree/master/pepitto) · [Demo ao vivo](https://emimuniz.github.io/Pepitto/)
 - [💡 Encurtador - Dev magic](https://github.com/emimuniz/Dev-magic)
-- [💡 Github App](https://github.com/emimuniz/github-app)
+- [💡 Github App](https://github.com/emimuniz/github-app) · [Demo ao vivo](https://emimuniz.github.io/github-app/)
 - [💡 Lyrics Search](https://github.com/emimuniz/Lyrics-search)
 - [💡 Primeiro APP](https://github.com/emimuniz/AllProjects/tree/master/primeiro-react)
-- [💡 TIK TOK CLONE](https://github.com/emimuniz/TIK-TOK-CLONE)
-- [💡 NETFLIX CLONE](https://github.com/emimuniz/NETFLIX-CLONE)
+- [💡 TIK TOK CLONE](https://github.com/emimuniz/TIK-TOK-CLONE) · [Demo ao vivo](https://emimuniz.github.io/TIK-TOK-CLONE/)
+- [💡 NETFLIX CLONE](https://github.com/emimuniz/NETFLIX-CLONE) · [Demo ao vivo](https://emimuniz.github.io/NETFLIX-CLONE/)
 
 
 
