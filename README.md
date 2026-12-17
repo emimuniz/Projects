@@ -27,20 +27,21 @@
 
 
 ## 🏷️ Projetos com JS 
-- [💡 BackgroundHexChange](https://github.com/emimuniz/Praticando-Js/tree/master/BackgroundHexChange)
-- [💡 BorderRadiusPreviewer](https://github.com/emimuniz/Praticando-Js/tree/master/BorderRadiusPreviewer)
-- [💡 CRUD](https://github.com/emimuniz/Praticando-Js/tree/master/CRUD)
-- [💡 ChangeBackground](https://github.com/emimuniz/Praticando-Js/tree/master/ChangeBackground)
-- [💡 ClearHair](https://github.com/emimuniz/Praticando-Js/tree/master/ClearHair)
-- [💡 ConvertNumberBinaries](https://github.com/emimuniz/Praticando-Js/tree/master/ConvertNumberBinaries)
-- [💡 Counter](https://github.com/emimuniz/Praticando-Js/tree/master/Counter)
-- [💡 ImageSlider](https://github.com/emimuniz/Praticando-Js/tree/master/ImageSlider)
-- [💡 Loading](https://github.com/emimuniz/Praticando-Js/tree/master/Loading)
-- [💡 MotivationalPhrases](https://github.com/emimuniz/Praticando-Js/tree/master/MotivationalPhrases)
-- [💡 PassMessage](https://github.com/emimuniz/Praticando-Js/tree/master/PassMessage)
-- [💡 RandomQuotes](https://github.com/emimuniz/Praticando-Js/tree/master/RandomQuotes)
-- [💡 SnakeGame](https://github.com/emimuniz/Praticando-Js/tree/master/SnakeGame)
-- [💡 Tomorrowland](https://github.com/emimuniz/Praticando-Js/tree/master/Tomorrowland) (Em construção)
+- [💡 BackgroundHexChange](https://github.com/emimuniz/Praticando-Js/tree/master/BackgroundHexChange) · [Demo ao vivo](https://emimuniz.github.io/Praticando-Js/BackgroundHexChange/)
+- [💡 BorderRadiusPreviewer](https://github.com/emimuniz/Praticando-Js/tree/master/BorderRadiusPreviewer) · [Demo ao vivo](https://emimuniz.github.io/Praticando-Js/BorderRadiusPreviewer/)
+- [💡 CRUD](https://github.com/emimuniz/Praticando-Js/tree/master/CRUD) · [Demo ao vivo](https://emimuniz.github.io/Praticando-Js/CRUD/)
+- [💡 ChangeBackground](https://github.com/emimuniz/Praticando-Js/tree/master/ChangeBackground) · [Demo ao vivo](https://emimuniz.github.io/Praticando-Js/ChangeBackground/)
+- [💡 ClearHair](https://github.com/emimuniz/Praticando-Js/tree/master/ClearHair) · [Demo ao vivo](https://emimuniz.github.io/Praticando-Js/ClearHair/)
+- [💡 ConvertNumberBinaries](https://github.com/emimuniz/Praticando-Js/tree/master/ConvertNumberBinaries) · [Demo ao vivo](https://emimuniz.github.io/Praticando-Js/ConvertNumberBinaries/)
+- [💡 Counter](https://github.com/emimuniz/Praticando-Js/tree/master/Counter) · [Demo ao vivo](https://emimuniz.github.io/Praticando-Js/Counter/)
+- [💡 ImageSlider](https://github.com/emimuniz/Praticando-Js/tree/master/ImageSlider) · [Demo ao vivo](https://emimuniz.github.io/Praticando-Js/ImageSlider/)
+- [💡 Loading](https://github.com/emimuniz/Praticando-Js/tree/master/Loading) · [Demo ao vivo](https://emimuniz.github.io/Praticando-Js/Loading/)
+- [💡 MotivationalPhrases](https://github.com/emimuniz/Praticando-Js/tree/master/MotivationalPhrases) · [Demo ao vivo](https://emimuniz.github.io/Praticando-Js/MotivationalPhrases/)
+- [💡 PassMessage](https://github.com/emimuniz/Praticando-Js/tree/master/PassMessage) · [Demo ao vivo](https://emimuniz.github.io/Praticando-Js/PassMessage/)
+- [💡 RandomQuotes](https://github.com/emimuniz/Praticando-Js/tree/master/RandomQuotes) · [Demo ao vivo](https://emimuniz.github.io/Praticando-Js/RandomQuotes/)
+- [💡 SnakeGame](https://github.com/emimuniz/Praticando-Js/tree/master/SnakeGame) · [Demo ao vivo](https://emimuniz.github.io/Praticando-Js/SnakeGame/)
+- [💡 Tomorrowland](https://github.com/emimuniz/Praticando-Js/tree/master/Tomorrowland) (Em construção) · [Demo ao vivo](https://emimuniz.github.io/Praticando-Js/Tomorrowland/)
+- [💡 Testimonials](https://github.com/emimuniz/Praticando-Js/tree/master/Testimonials) · [Demo ao vivo](https://emimuniz.github.io/Praticando-Js/Testimonials/)
 
 
 
